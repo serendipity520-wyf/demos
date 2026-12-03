@@ -1,0 +1,11 @@
+[project]
+name = "test-20261203"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "httpx>=0.28,<1",
+    "langchain-core>=1,<2",
+    "langchain-openai>=1,<2",
+    "langgraph>=1,<2",
+    "pydantic>=2,<3",
+]
